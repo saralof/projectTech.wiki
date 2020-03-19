@@ -14,3 +14,6 @@ Atom is een code editor ontwikkeld door GitHub, waardoor deze heel makkelijk te 
 #### Mijn code editor
 Ik heb tijdens dit project gewerkt met Visual Studio. Ik vond het prima werken, het was overzichtelijk hoe alles werkte. 
 Een handige extensie die ik had gebruikt was NPM van egamma. Deze extentie liet het zien als een npm in je package niet geïnstalleerd was, zodat je hem alsnog kon installeren. 
+
+#### Bron
+https://www.creativebloq.com/advice/best-code-editors
