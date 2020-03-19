@@ -1,13 +1,13 @@
-# Benchmark Dating
-Jongeren (< 24) zijn vaker opzoek naar iets casual, waar ouderen vaak een serieuze relatie zoeken. 
+# Benchmark DatingApp
+Jongeren (< 24) zijn vaker opzoek naar iets casuals, waar ouderen vaak een serieuze relatie zoeken. 
 
 ## Redenen om Datingapps te gebruiken
 * Je wilt een serieuze relatie en hoopt deze via een datingapp te vinden
-*Je verveelt je en wilt met iemand kletsen of gewoon lekker swipen
-*Je voelt je kut en wilt dat iemand je beter kan laten voelen
-*Je wilt meer mensen ontmoeten in je omgeving, bijvoorbeeld omdat je net bent verhuist
-*Je wilt iemand hebben om af en toe leuke dingen mee te doen
-*Je hebt weinig tot geen tijd om in het echt mensen te kunnen ontmoeten
+* Je verveelt je en wilt met iemand kletsen of gewoon lekker swipen
+* Je voelt je kut en wilt dat iemand je beter kan laten voelen
+* Je wilt meer mensen ontmoeten in je omgeving, bijvoorbeeld omdat je net bent verhuist
+* Je wilt iemand hebben om af en toe leuke dingen mee te doen
+* Je hebt weinig tot geen tijd om in het echt mensen te kunnen ontmoeten
 
 ## Wat voor iemand zoeken Datingapp gebruikers:
 * Man zoekt vrouw
