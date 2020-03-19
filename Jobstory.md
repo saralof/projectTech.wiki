@@ -1,1 +1,1 @@
-### Wanneer ik gematched word, wil ik zo snel mogelijk zoveel mogelijk over iemand te weet komen zodat ik weet of er een klik is.
+### Wanneer ik met iemand praat, wil ik onderwerpen te zien krijgen waarover we zouden kunnen praten, zodat het gesprek niet stil valt.
