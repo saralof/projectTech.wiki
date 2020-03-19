@@ -1,6 +1,7 @@
 # Code Editor
 Om code te schrijven is het nodig om een text editor te gebruiken. Er zijn veel verschillende editors. Daarom doe ik research naar de editors om te kijken welke het beste is. 
-#### Sublime Tekst 3
+
+#### Sublime Text 3
 Sublime is heel responsive. Je kan heel snel even een aanpassing maken in een bestandje. Er zijn ook veel extenties en plug-ins beschikbaar voor sublime waardoor er veel mogelijkheden zijn. Denk hierbij aan thema’s, linters, git plugins en color pickers. 
 Sublime is officieel betaald en zal blijven vragen om te betalen. Echter is er geen verschil tussen de betaalde en onbetaalde versie van het programma. Het vervelende aan de niet betaalde versie is dat je hierover steeds een pop-up zal krijgen.
 
