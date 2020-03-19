@@ -3,8 +3,8 @@
 ## Color Palette
 ![ColorPalette](https://user-images.githubusercontent.com/60660486/77066685-e3e2b680-69e3-11ea-88c4-f1d530fa359a.png)
 
-<pre>   #ffffff              #bebdbb              #f7bdc9              #af191c              #000000
-     Wit              licht grijs           licht roze            carmine               zwart</pre>
+<pre>  #ffffff              #bebdbb              #f7bdc9              #af191c              #000000
+    Wit              licht grijs           licht roze            carmine               zwart</pre>
 
 ## Font
 ![Comfortaa Regular](https://user-images.githubusercontent.com/60660486/77068084-489f1080-69e6-11ea-96a8-2a1cf3c43f71.png)
