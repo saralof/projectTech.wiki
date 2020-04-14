@@ -190,6 +190,7 @@ Hiermee kan je alleen laten zien wat iemand’s interesses zijn en overige infor
 Hoisting houdt in dat variabelen in Javascript altijd zover omhoog worden gepushed als mogelijk, waardoor het niet uitmaakt wanneer je deze aanroept, zolang je maar rekening houdt met Scopes. Ook functions worden gehoist, deze komen nog boven de variabelen uit. Je kan in je code dus eerst een variabele aanroepen, zonder dat deze nog is aangemaakt, als hij later in het bestand nog wel wordt aangemaakt.
 
 Echter wordt alleen de aangemaakte variabele naar boven gepushed, een waarde die aan een variabele wordt meegegeven blijft op zijn plek, dus als je een variabele aanroept voordat je hem aanmaakt (en waarde mee geeft) zal hij een waarde undefined hebben. Dit is enkel het geval bij een var. Const en let dienen altijd een waarde te hebben en krijgen anders een reference error. Toch worden const en let wel gehoist. Als een variabele in zo’n geval aangeroepen wordt voordat deze is aangemaakt, dan krijg je meteen een reference error.
+
 Om ervoor te zorgen dat je code goed werkt, is het dus belangrijk dat je er goed op let hoe de code is opgebouwd, zorg ervoor dat een variabele altijd eerst wordt aangemaakt en de juiste waarde mee krijgt voordat hij ergens wordt aangeroepen. 
 
 [Terug naar boven](#Front-end)
