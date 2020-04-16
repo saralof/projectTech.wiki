@@ -216,7 +216,7 @@ Voorbeeld:
 Let account = {
   name: ‘Jonny Baldwin’
   age: ‘26’
-  interests: “Videogames, cats”
+  interests: 'Videogames, cats'
 }
 jonnyInterests = account. name + ‘ likes ’ + account.interests
 console.log(jonnyInterests)
