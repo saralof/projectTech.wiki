@@ -75,7 +75,8 @@ Met een for-in loop haal je de data uit een object.
 var student = { name:"Bill", age: 25, degree: "Masters" };
 for (var item in student) {
   alert(student[item]); => 
-  // "Bill", then 25, then "Masters}
+  // "Bill", then 25, then "Masters
+}
 ```
 
 * Break statement
