@@ -72,10 +72,10 @@ Hierbij zou de for loop oplopen tot getal 9 waarna deze stopt.
 Met een for-in loop haal je de data uit een object. 
 
 ```
-var student = { name:"Bill", age: 25, degree: "Masters" };
+var student = { name:'Bill', age: 25, degree: 'Masters' };
 for (var item in student) {
   alert(student[item]); => 
-  // "Bill", then 25, then "Masters
+  // 'Bill', then 25, then 'Masters'
 }
 ```
 
@@ -131,7 +131,7 @@ export { nameVariable };
 bestand dat desbetreffende variabele nodig heeft: 
 
 ```
-import { nameVariable } from "./fileName"
+import { nameVariable } from './fileName'
 ```
 
 * function scope
@@ -149,9 +149,9 @@ Om een variabele te zoeken, zal javascript van binnen naar buiten werken. Roep j
 Voorbeeld: 
 
 ```
-const yesjs = document.getElementById("yesjs");
+const yesjs = document.getElementById('yesjs');
 
-yesjs.classList.remove("nojs");
+yesjs.classList.remove('nojs');
 
 
 for (i = 0; i < 3; i++) {
