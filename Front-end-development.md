@@ -33,34 +33,48 @@ Ook is het mogelijk voor de gebruiker om zijn bericht aan te passen. Met alleen 
 ## Loops
 * While loop
 Een while loop herhaalt een stuk code, tot er een eis is behaalt. Zo kun je bijvoorbeeld een stuk code 10 keer laten loopen.:
+
+```
 i = 0
 while (i <10) {
 i ++
 }
+```
 
 Zodra het “hoger” is als 10 stopt de loop omdat er een “false”statement uitkomt.
 
 * Do-while loop
 Hierbij wordt de code eerst gerunt waarna wordt gekeken of de “while” nog true is.
+
+```
 i = 0
 Do{
 i ++
 } while (i <10) 
+```
+
 Hierbij doet hij de loop een keer meer, omdat de while pas false wordt nadat de code was gerund. 
 Do-while loop wordt altijd minstens een keer gerund, voor de eerste while
 
 * For loop
 In een for loop wordt een variable met conditie bepaalt. Hierna een statement en een i++ die telkens een bij de som optelt.
 De forloop loopt het aantal keer dat in de tweede colomn wordt bepaald.
+
+```
 for (i = 0, i <10, i++){
 Console.log(i)}
+```
+
 Hierbij zou de for loop oplopen tot getal 9 waarna deze stopt. 
 
 * For-in loop
 Met een for-in loop haal je de data uit een object. 
+
+```
 var student = { name:"Bill", age: 25, degree: "Masters" };
 for (var item in student) {
 alert(student[item]);     // => "Bill", then 25, then "Masters}
+```
 
 * Break statement
 Als je een infinite (for) loop maakt, kan je deze stopzetten doormiddel van een break. De break zorgt ervoor dat de loop niet meer uitgevoerd word.
@@ -75,7 +89,9 @@ Een higher-order function is een functie die een andere functie aanroept. Hierdo
 
 Ex: 
 
+```
 Let fullName = (firstName) => (lastName) => firstName + lastName
+```
 
 Higher-order functies houden de code netter omdat je minder snel dingen dubbel hoeft te typen. Je kan ook sneller gegevens uit grotere functies opvragen met behulp van higher-order functions.
 
@@ -87,21 +103,33 @@ Javascript is opgedeeld in meerdere scopes, namelijk: Module scope, function sco
 * Global Scope
 Alle variabelen die niet binnen functies, blocks of modules zitten, zitten in de global scope. Deze variabelen zijn overal aan te roepen. Een variabele binnen de global scope kan op twee manieren worden aangemaakt: 
 Binnen het HTML bestand met: 
+
+```
 <script>
   let GLOBAL_DATA = { value : 1};
 </script>
+```
 
 of in een js bestand met: 
+
+```
 window.GLOBAL_DATA = { value: 1 };
+```
  
 * Module scope
 De module scope is wat voorheen de global scope was. Een module scope variabele is bereikbaar binnen het bestand waarin deze zit. De variabele moet los staan van functies om een module scope variabele te zijn. Alleen als een module wordt geëxporteerd kan een variabele ook bereikbaar zijn in een ander bestand.
 Exporteren gaat op deze manier,
 Bestand met desbetreffende variabele: 
+
+```
 export { nameVariable };
+```
 
 bestand dat desbetreffende variabele nodig heeft: 
+
+```
 import { nameVariable } from "./fileName"
+```
 
 * function scope
 Variabelen die worden aangemaakt binnen een functie zitten in een functie scope. Buiten deze functie kunnen deze variabelen niet aangeroepen worden. 
@@ -117,6 +145,7 @@ Om een variabele te zoeken, zal javascript van binnen naar buiten werken. Roep j
 
 Voorbeeld: 
 
+```
 const yesjs = document.getElementById("yesjs");
 
 yesjs.classList.remove("nojs");
@@ -136,6 +165,7 @@ function showBox() {
     hideMsg.classList.toggle('hideMsg')
     hideButton.classList.toggle('hideButton')
 }
+```
 
 Const yesjs is hier de enige variabele die zich in de module scope bevindt. 
 x en editMsg zitten in een block scope, maar geen functie scope. Buiten de {} kan je deze variabelen niet meer aanroepen. Binnen de block scope zit ook een functie scope, de variabelen die ik hierin aanmaak zijn alleen vanuit de functie scope aan te roepen, dus ook niet in de block scope waarin deze functie zich bevindt.
@@ -147,6 +177,8 @@ Vanuit de functie roep ik variabele x op. Javascript zal binnen de functie zoeke
 
 Closure betekend dat een functie zich binnen een andere functie bevindt. De binnenste functie kan de buitenste functie scope bereiken en dus variabelen aanroepen die zich binnen deze functie scope bevinden. 
 Voorbeeld:
+
+```
 function makeAdder(x) {
   return function(y) {
     return x + y;
@@ -158,6 +190,8 @@ var add10 = makeAdder(10);
 
 console.log(add5(2));  // 7
 console.log(add10(2)); // 12
+
+```
 
 In dit voorbeeld bevat function(y) zich in function makeAdder. Doordat function(y) zich hierbinnen bevind kan hij x aanroepen vanuit de functie boven hem. De binnenste functie is opgedeeld met deze scope chain: 
 * Local Function Scope – zijn eigen scope
@@ -175,6 +209,7 @@ Context in Javascript behandeld objecten. Om dit te doen gebruik je this. Dit ge
  
 Voorbeeld:
 
+```
 Let account = {
 name: ‘Jonny Baldwin’
 age: ‘26’
@@ -182,6 +217,8 @@ interests: “Videogames, cats”
 }
 jonnyInterests = account. name + ‘ likes ’ + account.interests
 console.log(jonnyInterests)
+```
+
 Hiermee kan je alleen laten zien wat iemand’s interesses zijn en overige informatie kan je weg laten. 
 
 [Terug naar boven](#Front-end)
