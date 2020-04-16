@@ -37,7 +37,7 @@ Een while loop herhaalt een stuk code, tot er een eis is behaalt. Zo kun je bijv
 ```
 i = 0
 while (i <10) {
-i ++
+  i ++
 }
 ```
 
@@ -49,7 +49,7 @@ Hierbij wordt de code eerst gerunt waarna wordt gekeken of de “while” nog tr
 ```
 i = 0
 Do{
-i ++
+  i ++
 } while (i <10) 
 ```
 
@@ -62,7 +62,8 @@ De forloop loopt het aantal keer dat in de tweede colomn wordt bepaald.
 
 ```
 for (i = 0, i <10, i++){
-Console.log(i)}
+  Console.log(i)
+}
 ```
 
 Hierbij zou de for loop oplopen tot getal 9 waarna deze stopt. 
@@ -73,7 +74,8 @@ Met een for-in loop haal je de data uit een object.
 ```
 var student = { name:"Bill", age: 25, degree: "Masters" };
 for (var item in student) {
-alert(student[item]);     // => "Bill", then 25, then "Masters}
+  alert(student[item]); => 
+  // "Bill", then 25, then "Masters}
 ```
 
 * Break statement
@@ -152,18 +154,18 @@ yesjs.classList.remove("nojs");
 
 
 for (i = 0; i < 3; i++) {
-let x = i
-let editMsg = document.querySelector('#editButton' + x)
+  let x = i
+  let editMsg = document.querySelector('#editButton' + x)
 
 function showBox() {
-    const clickEdit = document.getElementById('editMsg' + x)
-    const saveMsg = document.getElementById('saveMsg' + x)
-    const hideMsg = document.getElementById('theMsg' + x)
-    const hideButton = document.getElementById('editButton' + x)
-    clickEdit.classList.remove('hideEdit')
-    saveMsg.classList.remove('hideEdit')
-    hideMsg.classList.toggle('hideMsg')
-    hideButton.classList.toggle('hideButton')
+  const clickEdit = document.getElementById('editMsg' + x)
+  const saveMsg = document.getElementById('saveMsg' + x)
+  const hideMsg = document.getElementById('theMsg' + x)
+  const hideButton = document.getElementById('editButton' + x)
+  clickEdit.classList.remove('hideEdit')
+  saveMsg.classList.remove('hideEdit')
+  hideMsg.classList.toggle('hideMsg')
+  hideButton.classList.toggle('hideButton')
 }
 ```
 
@@ -211,9 +213,9 @@ Voorbeeld:
 
 ```
 Let account = {
-name: ‘Jonny Baldwin’
-age: ‘26’
-interests: “Videogames, cats”
+  name: ‘Jonny Baldwin’
+  age: ‘26’
+  interests: “Videogames, cats”
 }
 jonnyInterests = account. name + ‘ likes ’ + account.interests
 console.log(jonnyInterests)
